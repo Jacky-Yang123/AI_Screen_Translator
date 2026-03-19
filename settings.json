@@ -1,0 +1,66 @@
+{
+  "api_url": "http://127.0.0.1:1234/v1/chat/completions",
+  "api_key": "das",
+  "model_name": "qwen/qwen3.5-9b",
+  "translation_mode": "vision",
+  "source_language": "日本語",
+  "target_language": "简体中文",
+  "translation_prompt": "请将以下文本从{source_lang}翻译为{target_lang}，只输出翻译结果，不要添加任何解释：",
+  "vision_prompt": "请将这张游戏截图中的日语中的所有片假名与极难的非汉字的平假名的词组按顺序单独列出并附上中文翻译，最后直接附上整段话的地道的翻译。格式示例：输出：|わくわく,兴奋|コンビニ,便利店|；\\n<翻译>我很兴奋因为我要去便利店。只输出上述格式文本，不要添加任何解释，不要复述原句子。图片中没有文字时请保持沉默输出。：",
+  "context_history_count": 1,
+  "hotkey": "alt+a",
+  "stable_wait_seconds": 0.5,
+  "change_threshold": 0.1,
+  "check_interval": 0.5,
+  "source_opacity": 50,
+  "source_border_width": 5,
+  "source_border_color": "#000000",
+  "target_opacity": 20,
+  "target_border_width": 5,
+  "target_border_color": "#fffcd0",
+  "target_bg_color": "#000000",
+  "target_font_size": 25,
+  "target_font_color": "#ffffff",
+  "streaming_output": true,
+  "auto_expand_target": true,
+  "max_translation_chars": 500,
+  "source_geometry": [
+    554,
+    1065,
+    1583,
+    334
+  ],
+  "target_geometry": [
+    839,
+    675,
+    872,
+    347
+  ],
+  "api_profiles": [
+    {
+      "api_key": "das",
+      "api_url": "http://127.0.0.1:1234/v1/chat/completions",
+      "model_name": "qwen/qwen3.5-9b",
+      "name": "claude_按此"
+    }
+  ],
+  "current_profile_index": 1,
+  "prompt_profiles": [
+    {
+      "name": "我的旧提示词",
+      "translation_prompt": "请将以下文本从{source_lang}翻译为{target_lang}，只输出翻译结果，不要添加任何解释：",
+      "vision_prompt": "请将这张游戏截图中的文字翻译为{target_lang}，只输出翻译结果，不要添加任何解释。"
+    },
+    {
+      "name": "默认翻译",
+      "translation_prompt": "请将以下文本从{source_lang}翻译为{target_lang}，只输出翻译结果，不要添加任何解释：",
+      "vision_prompt": "请将这张游戏截图中的日语中的所有片假名与极难的非汉字平假名词组按顺序单独列出并附上中文翻译，最后直接附上整句话的翻译。格式示例：图片输入：私はわくわくする、だってコンビニに行くの。输出：|わくわく,兴奋|コンビニ,便利店|；\\n我很兴奋因为我要去便利店。只输出结果，不要添加任何解释："
+    },
+    {
+      "name": "列表翻译",
+      "translation_prompt": "请将以下文本从{source_lang}翻译为{target_lang}，只输出翻译结果，不要添加任何解释：",
+      "vision_prompt": "请将这张游戏截图中的日语中的所有片假名与极难的非汉字的平假名的词组按顺序单独列出并附上中文翻译，最后直接附上整段话的地道的翻译。格式示例：输出：|わくわく,兴奋|コンビニ,便利店|；\\n<翻译>我很兴奋因为我要去便利店。只输出上述格式文本，不要添加任何解释，不要复述原句子。图片中没有文字时请保持沉默输出。："
+    }
+  ],
+  "current_prompt_profile_index": 2
+}
